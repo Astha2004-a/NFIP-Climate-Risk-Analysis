@@ -1,0 +1,17 @@
+{
+    "notebook": "05_NFIP_Financial_Risk_Analysis",
+    "study_period": "2010\u20132024",
+    "annual_observations": 15,
+    "integrated_county_year_observations": 45042,
+    "primary_analysis_observations": 37650,
+    "unique_counties": 3064,
+    "total_real_insured_losses": 62293137177.004196,
+    "total_policy_year_exposure": 76259610.99693951,
+    "historical_diversification_ratio": 2.2794953393554622,
+    "historical_diversification_benefit_pct": 56.13064072845375,
+    "ml_test_observations": 7279,
+    "research_summary_worksheets": 19,
+    "financial_output_files": 93,
+    "analytical_integrity_checks": "Passed",
+    "fresh_runtime_reproducibility": "Passed in Google Colab using the original project datasets"
+}

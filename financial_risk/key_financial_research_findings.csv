@@ -1,0 +1,42 @@
+section,metric,value,unit,scope
+Historical Portfolio,Total insured losses,62293137177.004196,2024 USD,2010–2024 integrated panel
+Historical Portfolio,Total policy-year exposure,76259610.99693951,Policy-years,2010–2024 integrated panel
+Historical Portfolio,Mean annual insured losses,4152875811.8002796,2024 USD,15 annual observations
+Historical Portfolio,Annual loss volatility,4425048840.75719,2024 USD,15 annual observations
+Historical Portfolio,Portfolio-weighted loss cost,816.8562147465475,2024 USD per policy-year,2010–2024 integrated panel
+Historical Portfolio,Top three years loss share,57.212051245363924,Percent,2010–2024 integrated panel
+Geographic Concentration,State-level loss HHI,0.1696443701568078,Index,2010–2024
+Geographic Concentration,County-level loss Gini,0.9567629552518242,Index,2010–2024
+Historical Tail Risk,Historical Aggregate Losses: 80% VaR,5822716923.535704,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 80% ES,11879727188.017498,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 90% VaR,13266838894.724913,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 90% ES,13455974306.513355,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 95% VaR,13550542012.407576,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 95% ES,13550542012.407576,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 99% VaR,13550542012.407576,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Aggregate Losses: 99% ES,13550542012.407576,2024 USD,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 80% VaR,1189.953441805263,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 80% ES,2362.5620663439386,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 90% VaR,2441.9150306922293,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 90% ES,2637.391581894659,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 95% VaR,2735.1298574958737,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 95% ES,2735.129857495874,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 99% VaR,2735.1298574958737,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,Historical Loss Cost: 99% ES,2735.1298574958737,2024 USD per policy-year,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 80% VaR,5494245306.559567,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 80% ES,10908406235.434988,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 90% VaR,11274794227.28008,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 90% ES,12177347290.496616,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 95% VaR,12628623822.104883,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 95% ES,12628623822.104883,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 99% VaR,12628623822.104883,2024 USD,15 historical annual observations
+Historical Tail Risk,2024 Exposure-Standardized Losses: 99% ES,12628623822.104883,2024 USD,15 historical annual observations
+Geographic Diversification,Diversification ratio,2.2794953393554622,Ratio,Fixed 2024 geographic weights
+Geographic Diversification,Historical diversification benefit,56.13064072845375,Percent,Relative to perfect correlation
+Socioeconomic Vulnerability,Lowest-to-highest income P95 burden ratio,2.518531422083655,Ratio,Primary socioeconomic sample
+Socioeconomic Vulnerability,Highest-to-lowest poverty P95 burden ratio,2.6840458549574953,Ratio,Primary socioeconomic sample
+Financial Model Risk,Uncalibrated aggregate prediction bias,-87.0467867416886,Percent,Held-out 2022–2024 test sample
+Financial Model Risk,Uncalibrated aggregate prediction error,-13440496334.853405,2024 USD,Held-out 2022–2024 test sample
+Financial Model Risk,Calibrated aggregate prediction bias,-77.94656733502288,Percent,Held-out 2022–2024 test sample
+Financial Model Risk,Calibrated aggregate prediction error,-12035373065.402782,2024 USD,Held-out 2022–2024 test sample
+Financial Model Risk,Top 1% actual loss concentration,94.07626780282168,Percent,Held-out 2022–2024 test sample
