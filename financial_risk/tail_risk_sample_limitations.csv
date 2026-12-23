@@ -1,6 +1,0 @@
-confidence_level,annual_observations,effective_tail_observations,fewer_than_one_tail_observation,interpretation
-0.75,15,3.75,False,Exploratory historical tail estimate
-0.8,15,2.999999999999999,False,Exploratory historical tail estimate
-0.9,15,1.4999999999999996,False,Exploratory historical tail estimate
-0.95,15,0.7500000000000007,True,Dominated by maximum observed loss
-0.99,15,0.15000000000000013,True,Dominated by maximum observed loss

@@ -1,4 +1,0 @@
-dataset,observations,variables,unique_counties,first_year,last_year,real_losses_billions,policy_year_exposure
-Integrated Panel,45042,85,3064,2010,2024,62.2931371770042,76259610.99693951
-Primary Analysis,37650,85,2741,2010,2024,62.09073696498644,75064950.1820881
-Final ML Predictions,7279,15,2460,2022,2024,15.440542767808402,13710881.818977982
